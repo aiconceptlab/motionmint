@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+public/wasm/
+.env*
+!.env.example
+*.tsbuildinfo
+test-results/
+test-results-*.png
+next-env.d.ts

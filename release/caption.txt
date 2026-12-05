@@ -1,0 +1,14 @@
+Five seconds of movement. One reusable 3D animation. 🤖
+
+MotionMint takes a short camera capture or video, extracts body landmarks with MediaPipe, and transfers upper-body motion onto a 3D character.
+
+I tested it with a five-second public-domain CDC clip. 75 of 75 frames tracked, 6 animation channels, and an exportable GLB.
+
+Scrub the timeline, upload a VRM avatar for preview, or download the keyframes to use in your own project.
+
+Think indie games, animation prototyping and rapid virtual characters.
+
+Comment “CODE” to get the link.
+
+AI Concept Lab // 3D LAB
+#MotionCapture #ThreeJS #MediaPipe #GameDev #AIConceptLab
